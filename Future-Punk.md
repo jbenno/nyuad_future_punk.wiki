@@ -1,4 +1,3 @@
-# Future Punk
 ### NYU Abu Dhabi, Interactive Media
 ### Spring 2020, IM-UH 2513
 #### Joerg Blumtritt
