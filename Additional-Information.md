@@ -1,6 +1,6 @@
 # Future Punk - Additional Information.
 
-[Week by week schedule](https://github.com/jbenno/nyuad_future_punk/wiki)
+[Week by week schedule](Future-Punk)
 
 #### Instructor: Joerg Blumtritt
 #### Course Number: IM-UH 2513 
