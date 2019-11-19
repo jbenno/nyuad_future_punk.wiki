@@ -5,6 +5,8 @@
 
 *Speculative fiction, strategy planning, future studies: We work our way through the field of futurism and use its methods as our creative tool*
 
+![The Future (Patched together from two decades of Wired Magazine cover pages)](http://jbenno.net/wp-content/uploads/2019/11/Future.png)
+
 The future: let’s patch it together from scraps. Future studies and strategic foresight are 
 methods of guiding businesses and politics. Punk means to take the master’s tools apart, 
 repurpose them to serve our own goals. 
