@@ -2,14 +2,12 @@
 
 #### Gulf Futurism
 http://fatimaalqadiri.com/website/  
-https://www.taikwun.hk/en/programme/detail/phantom-plane-cyberpunk-in-the-year-of-the-future/467  
-
 https://coolhunting.com/design/dubai-global-grad-show-2019-highlights/  
 https://www.wired.com/2012/11/gulf-futurism/  
 https://www.dazeddigital.com/artsandculture/article/15040/1/the-desert-of-the-unreal  
 
 #### East Asia
-
+https://www.taikwun.hk/en/programme/detail/phantom-plane-cyberpunk-in-the-year-of-the-future/467  
 
 #### Surveillance
 https://www.straitstimes.com/asia/east-asia/emotion-recognition-is-chinas-new-surveillance-craze  
