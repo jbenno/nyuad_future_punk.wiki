@@ -19,4 +19,5 @@ https://c4ads.org/
 #### Futurism
 http://frontiersmagazine.org/roads-to-the-future-can-sci-fi-predict-them/  
 https://www.lsnglobal.com/macro-trends  
+https://www.nytimes.com/spotlight/future-oped  
 
