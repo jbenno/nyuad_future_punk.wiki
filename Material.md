@@ -5,7 +5,7 @@ http://fatimaalqadiri.com/website/
 https://coolhunting.com/design/dubai-global-grad-show-2019-highlights/  
 https://www.wired.com/2012/11/gulf-futurism/  
 https://www.dazeddigital.com/artsandculture/article/15040/1/the-desert-of-the-unreal  
-http://www.islamscifi.com/islamicates-volume1/  
+http://www.islamscifi.com/ and specifically http://www.islamscifi.com/islamicates-volume1/  
 
 #### East Asia
 https://www.taikwun.hk/en/programme/detail/phantom-plane-cyberpunk-in-the-year-of-the-future/467  
