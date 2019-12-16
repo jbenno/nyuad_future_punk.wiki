@@ -12,6 +12,8 @@ https://www.thenational.ae/uae/environment/sun-could-be-middle-east-s-biggest-ex
 
 #### East Asia
 https://www.taikwun.hk/en/programme/detail/phantom-plane-cyberpunk-in-the-year-of-the-future/467  
+https://bangaloremirror.indiatimes.com/opinion/others/specfix-is-bengaluru-indias-science-fiction-capital/articleshow/71962817.cms  
+
 
 #### Surveillance
 https://www.straitstimes.com/asia/east-asia/emotion-recognition-is-chinas-new-surveillance-craze  
@@ -24,4 +26,14 @@ https://c4ads.org/
 http://frontiersmagazine.org/roads-to-the-future-can-sci-fi-predict-them/  
 https://www.lsnglobal.com/macro-trends  
 https://www.nytimes.com/spotlight/future-oped  
+
+#### Science Fiction
+https://bostonreview.net/literature-culture-china-mieville-strategy-ruination  
+https://www.newyorker.com/magazine/2019/12/16/how-william-gibson-keeps-his-science-fiction-real  
+
+#### Time
+https://blog.longnow.org/02019/11/13/long-now-partners-with-github-on-its-long-term-archive-program-for-open-source-code/  
+
+#### Post Global
+https://www.wired.com/story/iran-internet-shutoff/  
 
