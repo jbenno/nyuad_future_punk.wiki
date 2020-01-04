@@ -18,14 +18,31 @@ https://bangaloremirror.indiatimes.com/opinion/others/specfix-is-bengaluru-india
 #### Surveillance
 https://www.straitstimes.com/asia/east-asia/emotion-recognition-is-chinas-new-surveillance-craze  
 https://ipvm.com/reports/hikvision-uyghur  
+https://news.yahoo.com/shattered-inside-the-secret-battle-to-save-americas-undercover-spies-in-the-digital-age-100029026.html  
 
 #### War
 https://c4ads.org/  
 
 #### Futurism
+https://www.researchgate.net/profile/Stuart_Candy/publication/338129083_Design_and_Futures/links/5e016748a6fdcc28373a78cf/Design-and-Futures.pdf?origin=publication_detail  
 http://frontiersmagazine.org/roads-to-the-future-can-sci-fi-predict-them/  
 https://www.lsnglobal.com/macro-trends  
 https://www.nytimes.com/spotlight/future-oped  
+https://futuryst.blogspot.com/  
+https://www.newstatesman.com/kim-stanley-robinson-interview  
+http://www.iftf.org/future-now/  
+https://www.lsnglobal.com/  
+https://www.france24.com/en/20200103-tech24-science-of-predicting-future-futurologists-changeist-bassme-the-box-1  
+
+##### 2020s
+
+https://avc.com/2019/12/what-happened-in-the-2010s/  
+https://alexdanco.com/2019/12/17/ten-predictions-for-the-2020s/ 
+https://danwang.co/2019-letter/  
+https://mobile.twitter.com/JonErlichman/status/1207314407895769088  
+https://www.bloomberg.com/news/articles/2020-01-02/58-words-and-phrases-that-got-us-through-a-crazy-decade-in-business  
+https://www.newyorker.com/culture/decade-in-review/the-top-thirty-cultural-moments-of-the-twenty-tens  
+https://www.theverge.com/platform/amp/2019/12/20/21029499/decade-fails-flops-tech-science-culture-apple-google-data-kickstarter-2010-2019
 
 #### Science Fiction
 https://bostonreview.net/literature-culture-china-mieville-strategy-ruination  
@@ -36,4 +53,7 @@ https://blog.longnow.org/02019/11/13/long-now-partners-with-github-on-its-long-t
 
 #### Post Global
 https://www.wired.com/story/iran-internet-shutoff/  
+
+#### Misc.
+https://dominiccummings.com/2020/01/02/two-hands-are-a-lot-were-hiring-data-scientists-project-managers-policy-experts-assorted-weirdos/
 
