@@ -35,14 +35,17 @@ https://www.lsnglobal.com/
 https://www.france24.com/en/20200103-tech24-science-of-predicting-future-futurologists-changeist-bassme-the-box-1  
 
 ##### 2020s
-
 https://avc.com/2019/12/what-happened-in-the-2010s/  
 https://alexdanco.com/2019/12/17/ten-predictions-for-the-2020s/ 
 https://danwang.co/2019-letter/  
 https://mobile.twitter.com/JonErlichman/status/1207314407895769088  
 https://www.bloomberg.com/news/articles/2020-01-02/58-words-and-phrases-that-got-us-through-a-crazy-decade-in-business  
 https://www.newyorker.com/culture/decade-in-review/the-top-thirty-cultural-moments-of-the-twenty-tens  
-https://www.theverge.com/platform/amp/2019/12/20/21029499/decade-fails-flops-tech-science-culture-apple-google-data-kickstarter-2010-2019
+https://www.theverge.com/platform/amp/2019/12/20/21029499/decade-fails-flops-tech-science-culture-apple-google-data-kickstarter-2010-2019  
+https://mobile.twitter.com/Jason/status/1213158056726536194  
+https://venturebeat.com/2020/01/02/top-minds-in-machine-learning-predict-where-ai-is-going-in-2020/  
+https://www.geekwire.com/2020/investor-predictions-2020-venture-capitalists-watch-startups-prepare/  
+https://mobile.twitter.com/Keith_Wasserman/status/1212429023843799041
 
 #### Science Fiction
 https://bostonreview.net/literature-culture-china-mieville-strategy-ruination  
@@ -55,5 +58,6 @@ https://blog.longnow.org/02019/11/13/long-now-partners-with-github-on-its-long-t
 https://www.wired.com/story/iran-internet-shutoff/  
 
 #### Misc.
-https://dominiccummings.com/2020/01/02/two-hands-are-a-lot-were-hiring-data-scientists-project-managers-policy-experts-assorted-weirdos/
+https://dominiccummings.com/2020/01/02/two-hands-are-a-lot-were-hiring-data-scientists-project-managers-policy-experts-assorted-weirdos/  
+https://mobile.twitter.com/auren/status/1212765434673393664
 
