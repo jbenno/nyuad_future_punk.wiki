@@ -37,6 +37,7 @@ The course is laid-out to work with futurism as a creative tool. The field of fu
 
 - Reading and watching the provided material is required each week in advance.
 - Assigned readings and videos will be discussed in class. Preparedness (i.e. having read/watched the assigned material), active participation, and therefore attendance to the classes will be graded.
+- All assignments are to be submitted via NYU Classes. Submitting just a link is absolutely sufficient unless stated otherwise.
 
 ## Grades and Rubrics
 
