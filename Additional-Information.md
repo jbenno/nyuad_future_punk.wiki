@@ -4,12 +4,12 @@
 
 #### Instructor: Joerg Blumtritt
 #### Course Number: IM-UH 2513 
-- Credit Hours: 4
-- Prerequisites: None
-- Time: Tues. 10:25-1:05, Thurs. 10:25-11:40
-- Classroom: IM Lab C3-029
-- Office Hours: Wednesdays by appointment
-- Office: C3 163
+Credit Hours: 4  
+Prerequisites: None  
+Time: Tues. 10:25-13:05, Thurs. 10:25-11:40  
+Classroom: IM Lab C3-029  
+Office Hours: Wednesdays by appointment  
+Office: C3 163  
 
 ### Course Rationale
 
