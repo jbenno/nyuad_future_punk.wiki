@@ -1,6 +1,7 @@
 ### Here go links and other stuff
 
 #### Gulf Futurism
+https://mobile.twitter.com/HamdanMohammed/status/1218847099799973889
 http://fatimaalqadiri.com/website/  
 https://coolhunting.com/design/dubai-global-grad-show-2019-highlights/  
 https://www.wired.com/2012/11/gulf-futurism/  
