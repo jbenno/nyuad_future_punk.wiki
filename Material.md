@@ -23,6 +23,7 @@ https://news.yahoo.com/shattered-inside-the-secret-battle-to-save-americas-under
 
 #### War
 https://c4ads.org/  
+https://www.wired.com/beyond-the-beyond/2020/01/web-semantics-chinese-futurist-military-jargon/  
 
 #### Futurism
 https://www.researchgate.net/profile/Stuart_Candy/publication/338129083_Design_and_Futures/links/5e016748a6fdcc28373a78cf/Design-and-Futures.pdf?origin=publication_detail  
@@ -46,7 +47,10 @@ https://www.theverge.com/platform/amp/2019/12/20/21029499/decade-fails-flops-tec
 https://mobile.twitter.com/Jason/status/1213158056726536194  
 https://venturebeat.com/2020/01/02/top-minds-in-machine-learning-predict-where-ai-is-going-in-2020/  
 https://www.geekwire.com/2020/investor-predictions-2020-venture-capitalists-watch-startups-prepare/  
-https://mobile.twitter.com/Keith_Wasserman/status/1212429023843799041
+https://mobile.twitter.com/Keith_Wasserman/status/1212429023843799041  
+https://www.bloomberg.com/graphics/2020-investment-outlooks/?srnd=premium  
+https://rhizome.org/editorial/2020/jan/10/michael-connors-decade-in-the-end-of-internet/  
+https://onezero.medium.com/how-science-fiction-imagined-the-2020s-f8e98a5bc729
 
 #### Science Fiction
 https://bostonreview.net/literature-culture-china-mieville-strategy-ruination  
@@ -60,5 +64,6 @@ https://www.wired.com/story/iran-internet-shutoff/
 
 #### Misc.
 https://dominiccummings.com/2020/01/02/two-hands-are-a-lot-were-hiring-data-scientists-project-managers-policy-experts-assorted-weirdos/  
-https://mobile.twitter.com/auren/status/1212765434673393664
+https://mobile.twitter.com/auren/status/1212765434673393664  
+https://wiki.lesswrong.com/wiki/Wireheading?_ga=2.79578836.1726700104.1579441276-599758128.1579097039
 
