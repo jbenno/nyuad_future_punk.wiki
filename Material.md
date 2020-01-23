@@ -26,6 +26,8 @@ https://c4ads.org/
 https://www.wired.com/beyond-the-beyond/2020/01/web-semantics-chinese-futurist-military-jargon/  
 
 #### Futurism
+
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">In 1844 the patent commissioner of the US Patent and Trademark Office said everything we needed was invented and it was time to shut down the patent office.<br><br>In this lost 1937 film Lowell Thomas presents an anti-dystopian view into the future wrapped in human ingenuity. <a href="https://t.co/XNiH4Sab4E">pic.twitter.com/XNiH4Sab4E</a></p>&mdash; Brian Roemmele (@BrianRoemmele) <a href="https://twitter.com/BrianRoemmele/status/1220156171866083328?ref_src=twsrc%5Etfw">January 23, 2020</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 https://www.researchgate.net/profile/Stuart_Candy/publication/338129083_Design_and_Futures/links/5e016748a6fdcc28373a78cf/Design-and-Futures.pdf?origin=publication_detail  
 http://frontiersmagazine.org/roads-to-the-future-can-sci-fi-predict-them/  
 https://www.lsnglobal.com/macro-trends  
@@ -61,6 +63,9 @@ https://blog.longnow.org/02019/11/13/long-now-partners-with-github-on-its-long-t
 
 #### Post Global
 https://www.wired.com/story/iran-internet-shutoff/  
+
+#### Design
+http://casajasmina.cc/
 
 #### Misc.
 https://dominiccummings.com/2020/01/02/two-hands-are-a-lot-were-hiring-data-scientists-project-managers-policy-experts-assorted-weirdos/  
