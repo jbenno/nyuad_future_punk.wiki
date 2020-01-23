@@ -37,51 +37,51 @@ it for their own creations.
 ## Draft Schedule
 *Subject to minor modification and clarification of language. Readings/videos refer to the complete text/video except when indicated otherwise.
 
-[### Week 1: What is future (if anything at all)](https://github.com/jbenno/nyuad_future_punk/wiki/01)
+#### [Week 1: What is future (if anything at all)](https://github.com/jbenno/nyuad_future_punk/wiki/01)
 *Introduction: What is the future? How can we think *about the future?*
 
-[### Week 2: There is no future](https://github.com/jbenno/nyuad_future_punk/wiki/02)
+#### [Week 2: There is no future](https://github.com/jbenno/nyuad_future_punk/wiki/02)
 *Utopia, uchronia, science fiction, speculation, exotism, escapism, Techno-determinism, Future punk*
 
-[### Week 3: Futurisms](https://github.com/jbenno/nyuad_future_punk/wiki/03)
+#### [Week 3: Futurisms](https://github.com/jbenno/nyuad_future_punk/wiki/03)
 *Manifestos, creating the future, declaring the future, understanding what might come, Ethno- and other identity-futurisms*
 
-[### Week 4: Speculative strategies and big business](https://github.com/jbenno/nyuad_future_punk/wiki/04)
+#### [Week 4: Speculative strategies and big business](https://github.com/jbenno/nyuad_future_punk/wiki/04)
 *Paul Saffo, scenario planning, “the dark spot of the next five to ten years”, Hype cycles, Possible vs. preferable, Speculative design, Planning your startup*
 
 #### Midterm project
 Draft and prototype “A thing from the future”, based on both, utopian thinking and startup ideology. The project can make use of creative writing, corporate “business planning”, visual techniques, maker tools, etc. The proposals will be presented and discussed in class before the work on the actual projects start.
 
-[### Week 5: Pace layers, history and other forms of velocity](https://github.com/jbenno/nyuad_future_punk/wiki/05) 
+#### [Week 5: Pace layers, history and other forms of velocity](https://github.com/jbenno/nyuad_future_punk/wiki/05) 
 *Con- and a-temporality*
 
-[### Week 6: Futurist dialectics and future ecology](https://github.com/jbenno/nyuad_future_punk/wiki/06)
+#### [Week 6: Futurist dialectics and future ecology](https://github.com/jbenno/nyuad_future_punk/wiki/06)
 *McLuhan’s Tetrad etc.*
 
-[### Week 7: The singularity is near: Messianism and eschatology (and mid term project due)](https://github.com/jbenno/nyuad_future_punk/wiki/07)
+#### [Week 7: The singularity is near: Messianism and eschatology (and mid term project due)](https://github.com/jbenno/nyuad_future_punk/wiki/07)
 *Fuller, Teilhard, Kurzweil, Singularity*
 
-[### Week 8: Systematic dystopianism](
+#### [Week 8: Systematic dystopianism](
 *Future punk in strategy and warfare*
 
-[### Week 9: What ever happens to musicians](https://github.com/jbenno/nyuad_future_punk/wiki/09)
+#### [Week 9: What ever happens to musicians](https://github.com/jbenno/nyuad_future_punk/wiki/09)
 *Soft signals and good narratives*
 
-[### Week 10: Now Punk](https://github.com/jbenno/nyuad_future_punk/wiki/10)
+#### [Week 10: Now Punk](https://github.com/jbenno/nyuad_future_punk/wiki/10)
 *The weirdness of the present*
  
-[### Week 11: The desert of the unreal](https://github.com/jbenno/nyuad_future_punk/wiki/11)
+#### [Week 11: The desert of the unreal](https://github.com/jbenno/nyuad_future_punk/wiki/11)
 *Going really far to talk about important things*
 
 Week 12 through 14 focus on the final project.
 
-[### Week 12: Punk](https://github.com/jbenno/nyuad_future_punk/wiki/12)
+#### Week 12: Punk](https://github.com/jbenno/nyuad_future_punk/wiki/12)
 *Patching it together*
 
-### Week 13: Final project work and discussions
+#### Week 13: Final project work and discussions
 *Studio class*
 
-### Week 14: Final project presentations and discussion
+#### Week 14: Final project presentations and discussion
 *Studio class*
 
 Presentation of the final project.
