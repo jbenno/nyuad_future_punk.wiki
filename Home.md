@@ -75,7 +75,7 @@ Draft and prototype “A thing from the future”, based on both, utopian thinki
 
 Week 12 through 14 focus on the final project.
 
-#### Week 12: Punk](https://github.com/jbenno/nyuad_future_punk/wiki/12)
+#### [Week 12: Punk](https://github.com/jbenno/nyuad_future_punk/wiki/12)
 *Patching it together*
 
 #### Week 13: Final project work and discussions
