@@ -27,7 +27,7 @@ https://www.wired.com/beyond-the-beyond/2020/01/web-semantics-chinese-futurist-m
 
 #### Futurism
 
-<blockquote class="twitter-tweet"><p lang="en" dir="ltr">In 1844 the patent commissioner of the US Patent and Trademark Office said everything we needed was invented and it was time to shut down the patent office.<br><br>In this lost 1937 film Lowell Thomas presents an anti-dystopian view into the future wrapped in human ingenuity. <a href="https://t.co/XNiH4Sab4E">pic.twitter.com/XNiH4Sab4E</a></p>&mdash; Brian Roemmele (@BrianRoemmele) <a href="https://twitter.com/BrianRoemmele/status/1220156171866083328?ref_src=twsrc%5Etfw">January 23, 2020</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+https://twitter.com/BrianRoemmele/status/1220156171866083328
 https://www.researchgate.net/profile/Stuart_Candy/publication/338129083_Design_and_Futures/links/5e016748a6fdcc28373a78cf/Design-and-Futures.pdf?origin=publication_detail  
 http://frontiersmagazine.org/roads-to-the-future-can-sci-fi-predict-them/  
 https://www.lsnglobal.com/macro-trends  
@@ -55,6 +55,7 @@ https://rhizome.org/editorial/2020/jan/10/michael-connors-decade-in-the-end-of-i
 https://onezero.medium.com/how-science-fiction-imagined-the-2020s-f8e98a5bc729
 
 #### Science Fiction
+Roal Society. “Royal Society Lates: Science Fiction.” Accessed January 24, 2020. https://royalsociety.org/science-events-and-lectures/2020/02/science-fiction/.
 https://bostonreview.net/literature-culture-china-mieville-strategy-ruination  
 https://www.newyorker.com/magazine/2019/12/16/how-william-gibson-keeps-his-science-fiction-real  
 
