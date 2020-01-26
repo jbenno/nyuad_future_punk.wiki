@@ -79,3 +79,6 @@ Diversity and inclusion are important tenets of NYUAD and my own teaching philos
 ## Academic Integrity
 The mandatory policies and procedures relating to academic integrity can be found here:  
 https://www.nyu.edu/about/policies-guidelines-compliance/policies-and-guidelines/academic-integrity-for-students-at-nyu.html
+
+## IM Lab and Tool Training
+Tool training is mandatory for using the IM LAB (Room C3 029).
