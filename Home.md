@@ -34,7 +34,7 @@ it for their own creations.
 
 ***
 
-## Draft Schedule
+## Schedule
 *Subject to minor modification and clarification of language. Readings/videos refer to the complete text/video except when indicated otherwise.
 
 #### [Week 1: What is future (if anything at all)](https://github.com/jbenno/nyuad_future_punk/wiki/01)
