@@ -52,7 +52,8 @@ https://www.geekwire.com/2020/investor-predictions-2020-venture-capitalists-watc
 https://mobile.twitter.com/Keith_Wasserman/status/1212429023843799041  
 https://www.bloomberg.com/graphics/2020-investment-outlooks/?srnd=premium  
 https://rhizome.org/editorial/2020/jan/10/michael-connors-decade-in-the-end-of-internet/  
-https://onezero.medium.com/how-science-fiction-imagined-the-2020s-f8e98a5bc729
+https://onezero.medium.com/how-science-fiction-imagined-the-2020s-f8e98a5bc729  
+https://www.edelman.com/sites/g/files/aatuss191/files/2019-03/2019_Edelman_Trust_Barometer_Global_Report.pdf
 
 #### Science Fiction
 Roal Society. “Royal Society Lates: Science Fiction.” Accessed January 24, 2020. https://royalsociety.org/science-events-and-lectures/2020/02/science-fiction/.
