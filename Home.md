@@ -61,7 +61,7 @@ Draft and prototype “A thing from the future”, based on both, utopian thinki
 #### [Week 7: The singularity is near: Messianism and eschatology (and mid term project due)](https://github.com/jbenno/nyuad_future_punk/wiki/07)
 *Fuller, Teilhard, Kurzweil, Singularity*
 
-#### [Week 8: Systematic dystopianism](
+#### [Week 8: Systematic dystopianism](https://github.com/jbenno/nyuad_future_punk/wiki/08)
 *Future punk in strategy and warfare*
 
 #### [Week 9: What ever happens to musicians](https://github.com/jbenno/nyuad_future_punk/wiki/09)
