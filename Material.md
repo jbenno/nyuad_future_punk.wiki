@@ -55,7 +55,8 @@ https://rhizome.org/editorial/2020/jan/10/michael-connors-decade-in-the-end-of-i
 https://onezero.medium.com/how-science-fiction-imagined-the-2020s-f8e98a5bc729  
 https://www.edelman.com/sites/g/files/aatuss191/files/2019-03/2019_Edelman_Trust_Barometer_Global_Report.pdf  
 http://www.digitalnewsreport.org/publications/2020/journalism-media-and-technology-trends-and-predictions-2020/  
-https://amp.axios.com/worlds-richest-and-poorest-countries-growth-trends-570972f9-4ded-4405-b16f-f8f7620d77f7.html
+https://amp.axios.com/worlds-richest-and-poorest-countries-growth-trends-570972f9-4ded-4405-b16f-f8f7620d77f7.html  
+https://medium.com/swlh/9-predictions-for-2020-2029-555312fc69fc  
 
 #### Science Fiction
 Roal Society. “Royal Society Lates: Science Fiction.” Accessed January 24, 2020. https://royalsociety.org/science-events-and-lectures/2020/02/science-fiction/.
