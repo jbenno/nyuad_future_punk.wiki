@@ -43,11 +43,11 @@ it for their own creations.
 #### [Week 2: There is no future](https://github.com/jbenno/nyuad_future_punk/wiki/02)
 *Utopia, uchronia, science fiction, speculation, exotism, escapism, Techno-determinism, Future punk*
 
-#### [Week 3: Futurisms](https://github.com/jbenno/nyuad_future_punk/wiki/03)
-*Manifestos, creating the future, declaring the future, understanding what might come, Ethno- and other identity-futurisms*
-
-#### [Week 4: Speculative strategies and big business](https://github.com/jbenno/nyuad_future_punk/wiki/04)
+#### [Week 3: Speculative strategies and big business](https://github.com/jbenno/nyuad_future_punk/wiki/03)
 *Paul Saffo, scenario planning, “the dark spot of the next five to ten years”, Hype cycles, Possible vs. preferable, Speculative design, Planning your startup*
+
+#### [Week 4: Futurisms](https://github.com/jbenno/nyuad_future_punk/wiki/04)
+*Manifestos, creating the future, declaring the future, understanding what might come, Ethno- and other identity-futurisms*
 
 #### Midterm project
 Draft and prototype “A thing from the future”, based on both, utopian thinking and startup ideology. The project can make use of creative writing, corporate “business planning”, visual techniques, maker tools, etc. The proposals will be presented and discussed in class before the work on the actual projects start.
