@@ -75,5 +75,6 @@ http://casajasmina.cc/
 #### Misc.
 https://dominiccummings.com/2020/01/02/two-hands-are-a-lot-were-hiring-data-scientists-project-managers-policy-experts-assorted-weirdos/  
 https://mobile.twitter.com/auren/status/1212765434673393664  
-https://wiki.lesswrong.com/wiki/Wireheading?_ga=2.79578836.1726700104.1579441276-599758128.1579097039
+https://wiki.lesswrong.com/wiki/Wireheading?_ga=2.79578836.1726700104.1579441276-599758128.1579097039  
+https://www.vox.com/recode/2020/2/27/21156358/surveillance-tech-coronavirus-china-facial-recognition
 
