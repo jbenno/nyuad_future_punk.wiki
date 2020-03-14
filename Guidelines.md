@@ -1,4 +1,11 @@
+## Assignments
+- The week by week assignments as well as signed talks and presentations can be found in this spreadsheet: https://docs.google.com/spreadsheets/d/1tjMgeCxer94o2KH1vtAGYdagyMVAU5VwKxYaZvt8jgc/edit?usp=sharing
+- Please send me your writing or other materials via email. Links are fine, too.
+- It helps if you put [Future Punk] in front of the email subject.
+
 ## Critical Work and Documentation
+### Notes
+- Make notes in a sharable doc like Google Doc or on you blog/Wordpress site
 
 ### Writing
 - Write clear, grammatically correct prose
