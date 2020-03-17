@@ -78,3 +78,12 @@ https://mobile.twitter.com/auren/status/1212765434673393664
 https://wiki.lesswrong.com/wiki/Wireheading?_ga=2.79578836.1726700104.1579441276-599758128.1579097039  
 https://www.vox.com/recode/2020/2/27/21156358/surveillance-tech-coronavirus-china-facial-recognition
 
+#### The Virus
+- ourworldindata.org: https://ourworldindata.org/coronavirus
+- JohnsHopkins data science dashboard on the virus: https://gisanddata.maps.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6  
+([mobile version here](https://www.arcgis.com/apps/opsdashboard/index.html#/85320e2ea5424dfaaa75ae62e5c06e61))  
+  
+This is the nice short story I mentioned:
+- Sterling, Bruce. “The Task Lamp.” Medium (blog), February 2019. https://medium.com/@bruces/the-task-lamp-by-bruce-sterling-2019-d4e4c03044a0.
+
+
