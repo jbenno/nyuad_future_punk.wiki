@@ -78,7 +78,7 @@ Week 12 through 14 focus on the final project.
 #### [Week 12: Punk](https://github.com/jbenno/nyuad_future_punk/wiki/12)
 *Patching it together*
 
-#### Week 13: Final project work and discussions
+#### [Week 13: Final project work and discussions](https://github.com/jbenno/nyuad_future_punk/wiki/13)
 *Studio class*
 
 #### Week 14: Final project presentations and discussion
