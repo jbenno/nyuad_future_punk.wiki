@@ -70,13 +70,13 @@ Draft and prototype “A thing from the future”, based on both, utopian thinki
 #### [Week 10: Now Punk](https://github.com/jbenno/nyuad_future_punk/wiki/10)
 *The weirdness of the present*
  
-#### [Week 11: The desert of the unreal](https://github.com/jbenno/nyuad_future_punk/wiki/11)
+#### [Week 11: Ultra Unreal](https://github.com/jbenno/nyuad_future_punk/wiki/11)
 *Going really far to talk about important things*
 
 Week 12 through 14 focus on the final project.
 
-#### [Week 12: Punk](https://github.com/jbenno/nyuad_future_punk/wiki/12)
-*Patching it together*
+#### [Week 12: The desert of the unreal](https://github.com/jbenno/nyuad_future_punk/wiki/12)
+*Gulf Futurism*
 
 #### [Week 13: Final project work and discussions](https://github.com/jbenno/nyuad_future_punk/wiki/13)
 *Studio class*
