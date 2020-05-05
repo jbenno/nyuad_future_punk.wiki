@@ -79,7 +79,9 @@ https://blog.longnow.org/02019/11/13/long-now-partners-with-github-on-its-long-t
 https://www.wired.com/story/iran-internet-shutoff/  
 
 #### Design
-http://casajasmina.cc/
+http://casajasmina.cc/  
+Neeley, J.Paul. Speculative Design and the Future of UI. Accessed May 5, 2020. https://www.youtube.com/watch?v=-bQdP1P0Ygg.
+
 
 #### Misc.
 https://dominiccummings.com/2020/01/02/two-hands-are-a-lot-were-hiring-data-scientists-project-managers-policy-experts-assorted-weirdos/  
