@@ -80,7 +80,8 @@ https://www.wired.com/story/iran-internet-shutoff/
 
 #### Design
 http://casajasmina.cc/  
-Neeley, J.Paul. Speculative Design and the Future of UI. Accessed May 5, 2020. https://www.youtube.com/watch?v=-bQdP1P0Ygg.
+Neeley, J.Paul. Speculative Design and the Future of UI. Accessed May 5, 2020. https://www.youtube.com/watch?v=-bQdP1P0Ygg.  
+https://www.youtube.com/user/ScienceGallery/playlists
 
 
 #### Misc.
