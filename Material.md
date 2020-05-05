@@ -1,6 +1,7 @@
 ### Here go links and other stuff
 
-> It interersts me a lot to see computation actually become a settled part of people’s everyday lives and just not be very exciting … like television for my grandfather’s generation. _Bruce Sterling_
+> It interersts me a lot to see computation actually become a settled part of people’s everyday lives and just not be very exciting … like television for my grandfather’s generation.  
+_Bruce Sterling_
 https://youtu.be/Fa85Lp0u5NA?t=232
 
 #### Gulf Futurism
